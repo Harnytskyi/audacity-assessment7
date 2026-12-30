@@ -1,0 +1,48 @@
+:root {
+  --paper: #f5f6f1;
+  --surface: #fbfcf9;
+  --ink: #1d2b24;
+  --muted: #737d75;
+  --line: #dce2db;
+  --line-dark: #a9b5aa;
+  --green: #2f684d;
+  --green-wash: #e8f0e9;
+  --coral: #c7614b;
+  --sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+
+  font-family: var(--sans);
+  color: var(--ink);
+  background-color: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background-image:
+    linear-gradient(rgb(47 104 77 / 2.5%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(47 104 77 / 2.5%) 1px, transparent 1px);
+  background-size: 32px 32px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  color: var(--ink);
+  background: #d6e5d8;
+}
